@@ -1,0 +1,54 @@
+/* AeroIPTVs design tokens: deep ocean-green, flat sky-blue + warm-white accent, rounded 12-18px corners */
+:root {
+  --bg: #0a1a1c;
+  --bg-2: #0d2124;
+  --bg-3: #11292c;
+  --panel: #11292c;
+  --panel-2: #183338;
+  --surface: rgba(24, 51, 56, 0.6);
+  --surface-2: rgba(28, 58, 63, 0.65);
+  --border: rgba(230, 225, 220, 0.12);
+  --border-strong: rgba(230, 225, 220, 0.24);
+
+  --text: #f4f1ed;
+  --text-2: #d6d0c9;
+  --muted: #a9a29a;
+
+  --c1: #4aa9e6;        /* sky blue */
+  --c1-deep: #2b86bf;
+  --c2: #f1e7d3;        /* warm white */
+  --c3: #f8f1e3;
+  --c3-soft: #f8f1e3;
+  --ink: #061214;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff8a8a;
+  --warn: #fbbf24;
+
+  --grad: #4aa9e6;
+  --grad-warm: #f1e7d3;
+  --grad-text: linear-gradient(#f4ecdc, #f4ecdc);
+  --shadow: 0 10px 28px -18px rgba(0,0,0,0.8);
+  --glow: none;
+  --lift: 0 10px 24px -14px rgba(0,0,0,0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 9px;
+  --r: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}

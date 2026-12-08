@@ -47,7 +47,7 @@ export default function OrderForm() {
       return;
     }
     const msg = [
-      'Hello AeroIPTVs, I want to order a subscription.',
+      'Hello Aero IPTV, I want to order a subscription.',
       '',
       `Plan: ${duration.label}`,
       `Screens at the same time: ${devices}`,

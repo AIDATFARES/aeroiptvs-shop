@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="footer-brand">
             <Logo />
             <p>
-              <Link href="/">AeroIPTVs</Link> (also written Aero IPTVs or Aero IPTV) brings <Link href="/channels/">50,000+ live channels</Link> and 200,000+ VOD movies and series to the TV, stick, phone or laptop you own. <Link href="/pricing/">Plans begin at $35</Link>, and the <Link href="/support/">support team</Link> replies day and night.
+              <Link href="/">Aero IPTV</Link> brings <Link href="/channels/">50,000+ live channels</Link> and 200,000+ VOD movies and series to the TV, stick, phone or laptop you own. <Link href="/pricing/">Plans begin at $35</Link>, and the <Link href="/support/">support team</Link> replies day and night.
             </p>
             <ul className="footer-region" aria-label="Regions served">
               <li>USA</li>
@@ -42,7 +42,7 @@ export default function Footer() {
           ))}
         </div>
         <div className="footer-bottom">
-          <p>© {year} AeroIPTVs. All rights reserved.</p>
+          <p>© {year} Aero IPTV. All rights reserved.</p>
           <p>Device, app and channel names belong to their owners and are shown only to describe compatibility.</p>
         </div>
       </div>

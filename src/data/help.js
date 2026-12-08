@@ -7,8 +7,8 @@ export const helpCategories = [
     id: 'getting-started',
     icon: 'play',
     title: 'Getting started',
-    seoTitle: 'AeroIPTVs Setup Help: From Order to First Channel',
-    metaDescription: 'AeroIPTVs setup help: choose a plan, get your Xtream, M3U or MAG login, install a player and open 50,000+ channels in 4K. Real people on WhatsApp 24/7.',
+    seoTitle: 'Aero IPTV Setup Help: From Order to First Channel',
+    metaDescription: 'Aero IPTV setup help: choose a plan, get your Xtream, M3U or MAG login, install a player and open 50,000+ channels in 4K. Real people on WhatsApp 24/7.',
     intro: 'Your first day with the service, from picking a plan to the first channel on your screen.',
     articles: [
       {
@@ -31,7 +31,7 @@ export const helpCategories = [
         slug: 'choosing-a-player',
         title: 'Choosing a player app',
         body: [
-          'AeroIPTVs plays inside player apps made by other companies, and the best one depends on your screen. When you order, the team names a good player for your exact model.',
+          'Aero IPTV plays inside player apps made by other companies, and the best one depends on your screen. When you order, the team names a good player for your exact model.',
           'Install it, then follow the [guide for your device](/installation/). One player can go on many devices; the plan only limits how many stream at once.',
         ],
       },
@@ -57,8 +57,8 @@ export const helpCategories = [
     id: 'troubleshooting',
     icon: 'wifi',
     title: 'Troubleshooting',
-    seoTitle: 'AeroIPTVs Fixes for Buffering, Login and EPG',
-    metaDescription: 'AeroIPTVs troubleshooting: fast fixes for buffering, a refused login, an empty TV guide, a dead channel or a closing app, with WhatsApp backup 24/7.',
+    seoTitle: 'Aero IPTV Fixes for Buffering, Login and EPG',
+    metaDescription: 'Aero IPTV troubleshooting: fast fixes for buffering, a refused login, an empty TV guide, a dead channel or a closing app, with WhatsApp backup 24/7.',
     intro: 'The fixes we give most often. If none of them works, the team is on WhatsApp at any hour.',
     articles: [
       {
@@ -107,8 +107,8 @@ export const helpCategories = [
     id: 'billing',
     icon: 'plans',
     title: 'Billing and account',
-    seoTitle: 'AeroIPTVs Renewals, Extra Screens, 5-Day Refund',
-    metaDescription: 'AeroIPTVs billing help: how renewals, extra screens and the 5-day refund window work. Plans start at $35 for 1 to 3 screens and never renew by themselves.',
+    seoTitle: 'Aero IPTV Renewals, Extra Screens, 5-Day Refund',
+    metaDescription: 'Aero IPTV billing help: how renewals, extra screens and the 5-day refund window work. Plans start at $35 for 1 to 3 screens and never renew by themselves.',
     intro: 'Renewing, adding screens, requesting a refund and keeping your login safe.',
     articles: [
       {

@@ -13,9 +13,9 @@ import { whatsappUrl } from '@/lib/whatsapp';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, faqLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Reseller Panel: IPTV Credit Packs from $399';
+const title = 'Aero IPTV Reseller Panel: IPTV Credit Packs from $399';
 const description =
-  'AeroIPTVs reseller programme: credit packs from $399, your own panel and prices. Sell the best IPTV subscription with 50,000+ channels in 4K, backed 24/7.';
+  'Aero IPTV reseller programme: credit packs from $399, your own panel and prices. Sell the best IPTV subscription with 50,000+ channels in 4K, backed 24/7.';
 const path = '/reseller/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -26,7 +26,7 @@ const panelFeatures = [
   { icon: 'doc', title: 'All three login types', text: 'Issue Xtream Codes, an M3U link or a MAG portal, depending on your client’s device.' },
   { icon: 'coins', title: 'A clear balance', text: 'Check your remaining credits and what a new line costs before you open it.' },
   { icon: 'gift', title: 'Test access', text: 'Let prospects test briefly before they pay, just as we do for direct customers.' },
-  { icon: 'chat', title: 'Team backup', text: 'Message the AeroIPTVs team on WhatsApp, any hour, for anything the panel does not cover.' },
+  { icon: 'chat', title: 'Team backup', text: 'Message the Aero IPTV team on WhatsApp, any hour, for anything the panel does not cover.' },
 ];
 
 const creditCards = [
@@ -51,8 +51,8 @@ export default function ResellerPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Reseller programme"
-        title="Run your own IPTV business with AeroIPTVs"
-        lead="An AeroIPTVs reseller receives a personal panel and a credit balance. You open client lines, renew them and set your own prices. Your clients get the same 50,000+ channels, 4K streams and [setup guides](/installation/) as direct customers."
+        title="Run your own IPTV business with Aero IPTV"
+        lead="An Aero IPTV reseller receives a personal panel and a credit balance. You open client lines, renew them and set your own prices. Your clients get the same 50,000+ channels, 4K streams and [setup guides](/installation/) as direct customers."
       >
         <div className="btn-row">
           <a href="#packs" className="btn btn--primary">View credit packs <Icon name="arrow" /></a>

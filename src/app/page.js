@@ -18,9 +18,9 @@ import { activeDurations, formatMoney, getPrice, lowestPlanPrice } from '@/lib/p
 import { buildMetadata } from '@/lib/seo';
 import { faqLd, graph, serviceLd, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs: IPTV Subscription for USA, Canada & Europe';
+const title = 'Aero IPTV: IPTV Subscription for USA, Canada & Europe';
 const description =
-  'AeroIPTVs (also typed Aero IPTVs): the best IPTV subscription and #1 IPTV service with 50,000+ channels and 200,000+ VOD in 4K. Try it free, 24/7 support.';
+  'Aero IPTV: the best IPTV subscription and #1 IPTV service with 50,000+ channels and 200,000+ VOD in 4K. Try it free, 24/7 support.';
 
 export const metadata = buildMetadata({ title, description, path: '/' });
 
@@ -44,10 +44,10 @@ export default function HomePage() {
               <b>4K</b> {lowestMonthly ? `From ${lowestMonthly} a month` : 'IPTV for every screen'}
             </p>
             <h1 id="hero-title">
-              Live sport, films and series on every screen, with <span className="gradient-text">AeroIPTVs</span>
+              Live sport, films and series on every screen, with <span className="gradient-text">Aero IPTV</span>
             </h1>
             <p className="lead">
-              AeroIPTVs (also typed Aero IPTVs or Aero IPTV) is an IPTV subscription for the USA, Canada and Europe. Your normal internet line brings <Link href="/channels/">50,000+ live channels</Link>, 200,000+ movies and series on demand and 4K picture wherever the source offers it. Watch on the <Link href="/devices/">TV, stick, phone or laptop you already have</Link>, with a <Link href="/installation/">setup guide</Link> for each one.
+              Aero IPTV is an IPTV subscription for the USA, Canada and Europe. Your normal internet line brings <Link href="/channels/">50,000+ live channels</Link>, 200,000+ movies and series on demand and 4K picture wherever the source offers it. Watch on the <Link href="/devices/">TV, stick, phone or laptop you already have</Link>, with a <Link href="/installation/">setup guide</Link> for each one.
             </p>
             <div className="btn-row">
               <Link href="/pricing/" className="btn btn--primary btn--lg">
@@ -70,7 +70,7 @@ export default function HomePage() {
             <div className="hero__screen">
               <Image
                 src="/images/hero/hero-aero.webp"
-                alt="AeroIPTVs player showing a baseball package with one channel per game and a live pitching clip"
+                alt="Aero IPTV player showing a baseball package with one channel per game and a live pitching clip"
                 width={1920}
                 height={987}
                 sizes="(max-width: 960px) 100vw, 620px"
@@ -89,7 +89,7 @@ export default function HomePage() {
       </section>
 
       {/* Facts strip */}
-      <section className="specs" aria-label="AeroIPTVs in numbers">
+      <section className="specs" aria-label="Aero IPTV in numbers">
         <ul className="specs__list">
           {highlights.map((h) => (
             <li key={h.label}>
@@ -103,7 +103,7 @@ export default function HomePage() {
       {/* Plans: three separate cards */}
       <section className="section" id="plans" aria-labelledby="plans-title">
         <div className="container">
-          <SectionHead eyebrow="Plans & prices" title="AeroIPTVs plans for 3, 6 or 12 months and 1 to 3 screens" id="plans-title">
+          <SectionHead eyebrow="Plans & prices" title="Aero IPTV plans for 3, 6 or 12 months and 1 to 3 screens" id="plans-title">
             Each plan includes the full [channel line-up](/channels/), the VOD library, 4K and Full HD streams, the TV guide and [round-the-clock help](/support/). The longer the plan, the lower the monthly cost.
           </SectionHead>
           <Pricing />
@@ -134,8 +134,8 @@ export default function HomePage() {
       {/* Player screenshot strip */}
       <section className="section" aria-labelledby="gallery-title">
         <div className="container">
-          <SectionHead eyebrow="Inside the player" title="See the player in action: real AeroIPTVs screens" id="gallery-title">
-            Unedited captures from a player app: live sport next to its guide, news, networks, films and series shelves. It all comes with one [AeroIPTVs plan](/pricing/), and the [channels page](/channels/) explains how it is grouped.
+          <SectionHead eyebrow="Inside the player" title="See the player in action: real Aero IPTV screens" id="gallery-title">
+            Unedited captures from a player app: live sport next to its guide, news, networks, films and series shelves. It all comes with one [Aero IPTV plan](/pricing/), and the [channels page](/channels/) explains how it is grouped.
           </SectionHead>
           <ScreenGallery />
           <div className="gallery-cta">
@@ -165,7 +165,7 @@ export default function HomePage() {
       <section className="section" aria-labelledby="devices-title">
         <div className="container">
           <SectionHead eyebrow="Devices" title="Works on the devices you already own" id="devices-title">
-            AeroIPTVs runs on [Fire TV Stick](/installation/firestick/), [Samsung](/installation/samsung-tv/) and [LG](/installation/lg-tv/) Smart TVs, [Android TV](/installation/android-tv/), Apple TV, MAG boxes, phones, tablets and computers, each with a step-by-step guide.
+            Aero IPTV runs on [Fire TV Stick](/installation/firestick/), [Samsung](/installation/samsung-tv/) and [LG](/installation/lg-tv/) Smart TVs, [Android TV](/installation/android-tv/), Apple TV, MAG boxes, phones, tablets and computers, each with a step-by-step guide.
           </SectionHead>
           <DeviceGrid limit={6} />
           <div className="btn-row" style={{ marginTop: 32 }}>
@@ -181,7 +181,7 @@ export default function HomePage() {
           <div className="resell-teaser">
             <div>
               <span className="eyebrow">Resellers</span>
-              <h2 id="resell-title">Build your own IPTV business with AeroIPTVs</h2>
+              <h2 id="resell-title">Build your own IPTV business with Aero IPTV</h2>
               <p className="lead">
                 Buy credits in bulk, open client lines from your own panel and set your own prices. One credit covers one month of one connection, and packs start at {packs[0].credits} credits for {formatMoney(packs[0].price)}.
               </p>
@@ -194,7 +194,7 @@ export default function HomePage() {
               <li><Icon name="panel" /> <span><strong>A personal panel</strong> to open, renew and track lines</span></li>
               <li><Icon name="coins" /> <span><strong>Credit packs</strong> from {packs[0].credits} to {packs[packs.length - 1].credits} credits</span></li>
               <li><Icon name="calc" /> <span><strong>A profit calculator</strong> on the <Link href="/reseller/">reseller page</Link></span></li>
-              <li><Icon name="chat" /> <span><strong>WhatsApp backup</strong> from the AeroIPTVs team</span></li>
+              <li><Icon name="chat" /> <span><strong>WhatsApp backup</strong> from the Aero IPTV team</span></li>
             </ul>
           </div>
         </div>
@@ -233,7 +233,7 @@ export default function HomePage() {
       <CtaBand
         title="Be set up before the next match starts"
         text="Pick a plan today, or [ask for a free trial](/free-trial/) and check the picture on your own TV first."
-        primary={{ href: '/pricing/', label: 'Open the AeroIPTVs plans' }}
+        primary={{ href: '/pricing/', label: 'Open the Aero IPTV plans' }}
         whatsappMessage={whatsappMessages.freeTrial}
         whatsappLabel="Try it free"
       />

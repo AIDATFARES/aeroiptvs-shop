@@ -3,7 +3,7 @@ import { parseArticle } from '@/lib/article';
 const body = `
 Buying an IPTV plan feels simple until the first busy evening. One person starts a match in the living room, another opens a series in the bedroom, a child grabs the tablet for cartoons, and the third stream quietly refuses to load. Nothing is broken. The plan was just too small for how the house really watches TV.
 
-This guide is for anyone comparing AeroIPTVs plans (you will also see the name typed Aero IPTVs, AeroIPTV or Aero IPTV, and all of them mean the same service). Instead of listing prices and leaving you to guess, it walks through your own household: how many people watch at once, how long you want to commit, which device you use and how fast your line is. By the end you will know which card on the [pricing page](/pricing/) to pick and why.
+This guide is for anyone comparing Aero IPTV plans. Instead of listing prices and leaving you to guess, it walks through your own household: how many people watch at once, how long you want to commit, which device you use and how fast your line is. By the end you will know which card on the [pricing page](/pricing/) to pick and why.
 
 ![Three plan cards for 3, 6 and 12 months, with the 12-month card marked as recommended](/images/blog/ar-cover-plan-picker.webp)
 
@@ -15,7 +15,7 @@ Most buyers count devices instead. A home with two TVs, two phones, a tablet and
 
 A simple way to get a real answer: think of the last three evenings and count how many screens were on at 8 pm. Use the highest figure. If it was never above two, a third screen would be money spent on nothing.
 
-## What a screen means on AeroIPTVs
+## What a screen means on Aero IPTV
 
 A screen is one device playing at one moment. You may install the player app on every device you own, because the plan limits simultaneous playback, not installations. The [FAQ](/faq/) gives the rule in two lines, and it is worth reading before you order.
 
@@ -33,7 +33,7 @@ Three screens cost three times the single plan: $105 for 3 months, $149.97 for 6
 
 ## Length: judge a plan by its monthly cost
 
-The second choice is how long to commit. AeroIPTVs sells 3, 6 and 12 months. The totals look very different, so divide each by its months before comparing.
+The second choice is how long to commit. Aero IPTV sells 3, 6 and 12 months. The totals look very different, so divide each by its months before comparing.
 
 ![A bar chart of the monthly cost of the 3, 6 and 12 month plans for one screen](/images/blog/ar-fig-plan-cost.webp)
 
@@ -58,7 +58,7 @@ Twelve months gives the lowest cost per month by a wide margin, and it is the ca
 
 ## What every plan should include
 
-Whatever the length, the features should be identical. A seller that holds features back for the longer plans is giving you a warning. On AeroIPTVs every plan contains:
+Whatever the length, the features should be identical. A seller that holds features back for the longer plans is giving you a warning. On Aero IPTV every plan contains:
 
 - 50,000+ live channels from every region
 - 200,000+ VOD movies and series
@@ -90,7 +90,7 @@ If your line is modest, a lower screen count with a cable-connected main TV will
 
 ## Use the free trial properly
 
-The most reliable test of any plan is your own TV on your own line. AeroIPTVs offers a [free trial](/free-trial/) on request, with no card. Do not waste it on a quick look. Plan it:
+The most reliable test of any plan is your own TV on your own line. Aero IPTV offers a [free trial](/free-trial/) on request, with no card. Do not waste it on a quick look. Plan it:
 
 1. Ask for the trial on an evening when you normally watch, so the line and the servers are under a realistic load.
 2. Play the live channels you really follow, not only the first ones in the list.
@@ -138,7 +138,7 @@ It is wiser to begin with a trial or a 3-month plan. Once you are happy, 12 mont
 
 No. Install the player on all your devices. The screen count limits only how many play at once.
 
-### Does AeroIPTVs renew automatically?
+### Does Aero IPTV renew automatically?
 
 No. The website holds no card details, so nothing renews on its own. You choose when to renew, through WhatsApp.
 
@@ -152,8 +152,8 @@ Count simultaneous screens, not devices. Judge the length by the monthly figure 
 export default {
   slug: 'choose-an-iptv-plan',
   title: 'How to Choose an IPTV Plan: Screens, Length and a Real Trial',
-  seoTitle: 'AeroIPTVs Guide: How to Choose the Right IPTV Plan',
-  metaDescription: 'AeroIPTVs plan guide: count the screens you really use, compare 3, 6 and 12 months by monthly cost, match the login to your device and test before you pay.',
+  seoTitle: 'Aero IPTV Guide: How to Choose the Right IPTV Plan',
+  metaDescription: 'Aero IPTV plan guide: count the screens you really use, compare 3, 6 and 12 months by monthly cost, match the login to your device and test before you pay.',
   description:
     'A practical guide to picking an IPTV plan: count simultaneous screens, compare lengths by monthly cost, match the login type to your device and run a proper free trial first.',
   category: 'Buying guide',

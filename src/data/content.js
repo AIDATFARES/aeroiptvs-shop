@@ -1,4 +1,4 @@
-/** Marketing content blocks. Every claim here must stay accurate for AeroIPTVs. */
+/** Marketing content blocks. Every claim here must stay accurate for Aero IPTV. */
 
 export const categoryTabs = [
   { id: 'all', label: 'All sections' },
@@ -82,7 +82,7 @@ export const features = [
 
 /** Short reassurances shown near the plans. */
 export const promises = [
-  { icon: 'gift', title: 'Try before you pay', text: 'Watch AeroIPTVs at home with a [free trial](/free-trial/) before you spend a cent.' },
+  { icon: 'gift', title: 'Try before you pay', text: 'Watch Aero IPTV at home with a [free trial](/free-trial/) before you spend a cent.' },
   { icon: 'plans', title: 'Clear totals', text: 'Every [plan card](/pricing/) states the length, the screens and the total. No contract and no surprise extras.' },
   { icon: 'shield', title: '5-day refund window', text: 'If a technical problem blocks playback and support cannot solve it, the [refund policy](/refund-policy/) covers the first 5 days.' },
   { icon: 'globe', title: 'Built for three regions', text: 'Meant for homes in the USA, Canada and Europe, with channels from every part of the world.' },

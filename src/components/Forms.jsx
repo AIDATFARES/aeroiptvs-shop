@@ -52,7 +52,7 @@ export function TrialForm() {
     const first = Object.keys(errs)[0];
     if (first) { document.getElementById(`${id}-${first}`)?.focus(); return; }
     openWhatsApp([
-      'Hello AeroIPTVs, I would like to test the service with a free trial.',
+      'Hello Aero IPTV, I would like to test the service with a free trial.',
       '',
       `Name: ${v.name.trim()}`,
       `Country: ${v.region}`,
@@ -142,7 +142,7 @@ export function ContactForm() {
     const first = Object.keys(errs)[0];
     if (first) { document.getElementById(`${id}-${first}`)?.focus(); return; }
     openWhatsApp([
-      `Hi AeroIPTVs team, this is ${v.name.trim()}.`,
+      `Hi Aero IPTV team, this is ${v.name.trim()}.`,
       `Topic: ${v.topic}`,
       v.device.trim() ? `Device: ${v.device.trim()}` : null,
       '',
@@ -154,7 +154,7 @@ export function ContactForm() {
 
   return (
     <form className="card form-card" onSubmit={submit} noValidate>
-      <h2 className="form-card__title">Write to the AeroIPTVs team</h2>
+      <h2 className="form-card__title">Write to the Aero IPTV team</h2>
       <div className="form">
         <div className="form-row">
           <Field id={`${id}-name`} label="Your name" required error={errors.name}>

@@ -5,9 +5,9 @@ import { posts } from '@/data/blog';
 import { buildMetadata, absoluteUrl } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Blog: Choosing a Plan and Fixing Buffering';
+const title = 'Aero IPTV Blog: Choosing a Plan and Fixing Buffering';
 const description =
-  'AeroIPTVs blog: two in-depth guides on choosing the best IPTV subscription for your screens and budget, and on stopping buffering with router and Wi-Fi fixes.';
+  'Aero IPTV blog: two in-depth guides on choosing the best IPTV subscription for your screens and budget, and on stopping buffering with router and Wi-Fi fixes.';
 const path = '/blog/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -27,8 +27,8 @@ export default function BlogIndex() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Blog"
-        title="Two long guides from AeroIPTVs"
-        lead="Two detailed, practical articles from the AeroIPTVs team: how to choose the right plan, and how to get rid of buffering. Short answers are in the [help centre](/support/)."
+        title="Two long guides from Aero IPTV"
+        lead="Two detailed, practical articles from the Aero IPTV team: how to choose the right plan, and how to get rid of buffering. Short answers are in the [help centre](/support/)."
       />
       <section className="section">
         <div className="container">

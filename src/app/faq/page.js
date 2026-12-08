@@ -6,9 +6,9 @@ import { allFaq, faqCategories } from '@/data/faq';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, faqLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs FAQ: Trial, Screens, Devices and Refunds';
+const title = 'Aero IPTV FAQ: Trial, Screens, Devices and Refunds';
 const description =
-  'AeroIPTVs FAQ about the best IPTV subscription: free trial, 50,000+ channels, 200,000+ VOD, 4K, 1 to 3 screens, devices, logins, payment and refunds.';
+  'Aero IPTV FAQ about the best IPTV subscription: free trial, 50,000+ channels, 200,000+ VOD, 4K, 1 to 3 screens, devices, logins, payment and refunds.';
 const path = '/faq/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -21,7 +21,7 @@ export default function FaqPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="FAQ"
-        title="Common questions about AeroIPTVs"
+        title="Common questions about Aero IPTV"
         lead="The things customers ask most, before and after subscribing, grouped by topic. Step-by-step fixes are in the [help centre](/support/)."
       >
         <nav aria-label="FAQ topics" className="chip-row">

@@ -3,9 +3,9 @@ import { JsonLd, PageHero } from '@/components/ui';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Order: Choose Your Plan, Confirm on WhatsApp';
+const title = 'Aero IPTV Order: Choose Your Plan, Confirm on WhatsApp';
 const description =
-  'AeroIPTVs order form: choose 3, 6 or 12 months, 1 to 3 screens and your device, then confirm on WhatsApp. The best IPTV subscription, 50,000+ channels in 4K.';
+  'Aero IPTV order form: choose 3, 6 or 12 months, 1 to 3 screens and your device, then confirm on WhatsApp. The best IPTV subscription, 50,000+ channels in 4K.';
 const path = '/order/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -21,7 +21,7 @@ export default function OrderPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Order"
-        title="Order your AeroIPTVs plan"
+        title="Order your Aero IPTV plan"
         lead="Choose the plan, screens and device, and the form writes the WhatsApp message for you. A team member then confirms the total, the payment and the activation in the chat. Want to compare first? See [all prices](/pricing/) or the [refund policy](/refund-policy/)."
       />
       <section className="section">

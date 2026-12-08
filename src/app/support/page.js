@@ -9,9 +9,9 @@ import { guides } from '@/data/guides';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Support: Help Centre and 24/7 WhatsApp Chat';
+const title = 'Aero IPTV Support: Help Centre and 24/7 WhatsApp Chat';
 const description =
-  'AeroIPTVs support for the best IPTV subscription: searchable fixes for setup, logins, buffering, the EPG and refunds, plus real people on WhatsApp 24/7.';
+  'Aero IPTV support for the best IPTV subscription: searchable fixes for setup, logins, buffering, the EPG and refunds, plus real people on WhatsApp 24/7.';
 const path = '/support/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -24,8 +24,8 @@ export default function HelpPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Support centre"
-        title="The AeroIPTVs help centre"
-        lead="Search every AeroIPTVs help article on installing, signing in, playback and billing. Still stuck? A real person answers on WhatsApp, day or night."
+        title="The Aero IPTV help centre"
+        lead="Search every Aero IPTV help article on installing, signing in, playback and billing. Still stuck? A real person answers on WhatsApp, day or night."
       >
         <HelpSearch />
       </PageHero>

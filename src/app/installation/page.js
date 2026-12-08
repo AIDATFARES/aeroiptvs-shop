@@ -8,9 +8,9 @@ import { guides } from '@/data/guides';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Setup Guides: 10 TVs, Boxes, Phones and PCs';
+const title = 'Aero IPTV Setup Guides: 10 TVs, Boxes, Phones and PCs';
 const description =
-  'AeroIPTVs setup guides for 10 devices, from Firestick, Samsung and LG TVs to Apple TV, MAG, phones and PCs: start the best IPTV subscription in minutes.';
+  'Aero IPTV setup guides for 10 devices, from Firestick, Samsung and LG TVs to Apple TV, MAG, phones and PCs: start the best IPTV subscription in minutes.';
 const path = '/installation/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -23,8 +23,8 @@ export default function InstallationIndex() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Setup guides"
-        title="Install AeroIPTVs on your device, step by step"
-        lead="Choose the device you watch on and follow its guide, from downloading a player to your first channel. Most setups take only a few minutes. If your screen differs from the steps, the AeroIPTVs team can talk you through it on WhatsApp at any hour, and the [support centre](/support/) covers common errors."
+        title="Install Aero IPTV on your device, step by step"
+        lead="Choose the device you watch on and follow its guide, from downloading a player to your first channel. Most setups take only a few minutes. If your screen differs from the steps, the Aero IPTV team can talk you through it on WhatsApp at any hour, and the [support centre](/support/) covers common errors."
       />
 
       <section className="section">

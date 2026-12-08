@@ -9,9 +9,9 @@ import { features } from '@/data/content';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Features: 4K, TV Guide and 3 Login Types';
+const title = 'Aero IPTV Features: 4K, TV Guide and 3 Login Types';
 const description =
-  'AeroIPTVs features: the #1 IPTV subscription with 50,000+ channels, 200,000+ VOD movies and series, 4K and Full HD, a TV guide and 24/7 WhatsApp help.';
+  'Aero IPTV features: the #1 IPTV subscription with 50,000+ channels, 200,000+ VOD movies and series, 4K and Full HD, a TV guide and 24/7 WhatsApp help.';
 const path = '/features/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -23,7 +23,7 @@ const deep = [
     text: 'Each channel carries its logo and what is airing now, and groups follow type and country. Move from sport to news to entertainment with the remote and pin the channels you watch most.',
     points: ['50,000+ live channels', 'Now and next on every channel', 'Favourites and recent channels in most players'],
     image: '/images/player/ar-03.webp',
-    alt: 'AeroIPTVs player listing regional network stations by city with a daytime programme playing in the preview',
+    alt: 'Aero IPTV player listing regional network stations by city with a daytime programme playing in the preview',
     w: 1920,
     h: 994,
     raw: true,
@@ -34,7 +34,7 @@ const deep = [
     text: 'Films and shows have their own shelves, each title with a poster and a score. Episodes are grouped by season, and most players resume at the minute you stopped.',
     points: ['Films and complete series', 'Posters, scores and summaries', 'Resume where you left off in most players'],
     image: '/images/player/ar-10.webp',
-    alt: 'AeroIPTVs movie category showing rows of posters with their years and ratings',
+    alt: 'Aero IPTV movie category showing rows of posters with their years and ratings',
     w: 1920,
     h: 992,
     raw: true,
@@ -45,7 +45,7 @@ const deep = [
     text: 'Install the player on every device you own. The plan decides how many play together, so a match, a drama and a cartoon can run side by side.',
     points: ['1, 2 or 3 screens at once', 'Smart TVs, sticks, MAG boxes, phones and computers', 'A setup guide for every device'],
     image: '/images/sections/ar-device-lineup.webp',
-    alt: 'Illustration of a TV, laptop, phone and streaming stick all playing AeroIPTVs',
+    alt: 'Illustration of a TV, laptop, phone and streaming stick all playing Aero IPTV',
     w: 1200,
     h: 800,
   },
@@ -59,8 +59,8 @@ export default function FeaturesPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Features"
-        title="What every AeroIPTVs plan gives you"
-        lead="AeroIPTVs combines live TV, a VOD library, a programme guide and three login types in one subscription. This page shows what each part means in everyday use, before you compare the [plans](/pricing/)."
+        title="What every Aero IPTV plan gives you"
+        lead="Aero IPTV combines live TV, a VOD library, a programme guide and three login types in one subscription. This page shows what each part means in everyday use, before you compare the [plans](/pricing/)."
       />
       <section className="section" aria-labelledby="all-features-title">
         <div className="container">

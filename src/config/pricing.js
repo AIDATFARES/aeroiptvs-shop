@@ -1,5 +1,5 @@
 /**
- * AeroIPTVs: pricing configuration (every price on the website comes from here).
+ * Aero IPTV: pricing configuration (every price on the website comes from here).
  *
  * - `price: null` shows "Price on request" and the CTA opens WhatsApp for that exact plan.
  * - `enabled: false` hides a duration everywhere (cards, table, order form).

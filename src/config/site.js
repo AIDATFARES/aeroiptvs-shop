@@ -1,14 +1,14 @@
 /**
- * AeroIPTVs: central business configuration.
+ * Aero IPTV: central business configuration.
  * Every claim on the website is read from this file (or ./pricing.js).
  * `null` means "not confirmed": the UI hides it instead of guessing.
  */
 
 export const site = {
-  name: 'AeroIPTVs',
-  shortName: 'AeroIPTVs',
+  name: 'Aero IPTV',
+  shortName: 'Aero IPTV',
   /** Other spellings people type into search (structured data, Google site name). */
-  alternateNames: ['AeroIPTVs IPTV', 'Aero IPTVs', 'Aero IPTVs IPTV', 'AeroIPTV', 'Aero IPTV', 'aeroiptvs.shop'],
+  alternateNames: ['AeroIPTV', 'Aero TV', 'AeroIPTVs', 'Aero IPTVs', 'aeroiptvs.shop'],
   contentUpdated: '2026-12-08',
   verification: { google: null, bing: null, yandex: null },
   legalName: null,
@@ -18,7 +18,7 @@ export const site = {
   ogLocale: 'en_US',
   tagline: 'Live TV, films and series on every screen you own.',
   description:
-    'AeroIPTVs is a 4K IPTV subscription for the USA, Canada and Europe with 50,000+ live channels, 200,000+ VOD movies and series, a TV guide, up to 3 screens and 24/7 WhatsApp help.',
+    'Aero IPTV is a 4K IPTV subscription for the USA, Canada and Europe with 50,000+ live channels, 200,000+ VOD movies and series, a TV guide, up to 3 screens and 24/7 WhatsApp help.',
   ogImage: '/og/aeroiptvs-share.png',
   themeColor: '#0a1a1c',
 
@@ -48,7 +48,7 @@ export const facts = {
   servingRegions: ['USA', 'Canada', 'Europe'],
 };
 
-const B = 'AeroIPTVs';
+const B = 'Aero IPTV';
 
 /** Prefilled WhatsApp messages, by context. */
 export const whatsappMessages = {

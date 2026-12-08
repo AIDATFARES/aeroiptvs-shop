@@ -7,9 +7,9 @@ import { facts, site, whatsappMessages } from '@/config/site';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Contact: Chat with the Team on WhatsApp 24/7';
+const title = 'Aero IPTV Contact: Chat with the Team on WhatsApp 24/7';
 const description =
-  'AeroIPTVs contact: reach a real person on WhatsApp 24/7 about the best IPTV subscription, 50,000+ channels, free trial requests, setup help and plan advice.';
+  'Aero IPTV contact: reach a real person on WhatsApp 24/7 about the best IPTV subscription, 50,000+ channels, free trial requests, setup help and plan advice.';
 const path = '/contact/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -28,8 +28,8 @@ export default function ContactPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Contact"
-        title="Talk to the AeroIPTVs team"
-        lead="WhatsApp is the fastest way to reach AeroIPTVs, day or night. Ask about [plans](/pricing/), check a channel, request a [free trial](/free-trial/) or get help with [setup](/installation/)."
+        title="Talk to the Aero IPTV team"
+        lead="WhatsApp is the fastest way to reach Aero IPTV, day or night. Ask about [plans](/pricing/), check a channel, request a [free trial](/free-trial/) or get help with [setup](/installation/)."
       />
 
       <section className="section">

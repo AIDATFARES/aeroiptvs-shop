@@ -14,7 +14,7 @@ export function LogoMark({ size = 38 }) {
   );
 }
 
-/** AeroIPTVs logo, linking home (on the homepage it scrolls back to the top). */
+/** Aero IPTV logo, linking home (on the homepage it scrolls back to the top). */
 export default function Logo({ onNavigate }) {
   const pathname = usePathname();
   const onClick = (e) => {
@@ -26,11 +26,11 @@ export default function Logo({ onNavigate }) {
     }
   };
   return (
-    <Link href="/" className="mi-logo" aria-label="AeroIPTVs, home" onClick={onClick}>
+    <Link href="/" className="mi-logo" aria-label="Aero IPTV, home" onClick={onClick}>
       <LogoMark />
       <span className="mi-logo__text">
         <span className="mi-logo__name">Aero</span>
-        <span className="mi-logo__sub">IPTVs</span>
+        <span className="mi-logo__sub">IPTV</span>
       </span>
     </Link>
   );

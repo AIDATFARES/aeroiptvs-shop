@@ -34,10 +34,10 @@ export function SectionHead({ eyebrow, title, children, center = false, as: H = 
   );
 }
 
-/** Link the first plain "AeroIPTVs" mention (outside existing links) to the homepage. */
+/** Link the first plain "Aero IPTV" mention (outside existing links) to the homepage. */
 export function linkBrandHome(text = '') {
   let done = false;
-  return text.replace(/(\[[^\]]*\]\([^)]*\))|\bAeroIPTVs\b/g, (m, link) => {
+  return text.replace(/(\[[^\]]*\]\([^)]*\))|\bAero IPTV\b/g, (m, link) => {
     if (link || done) return m;
     done = true;
     return `[${m}](/)`;
@@ -58,7 +58,7 @@ export function PageHero({ breadcrumbs, eyebrow, title, lead, children, narrow =
   );
 }
 
-export function CtaBand({ title, text, primary = { href: '/pricing/', label: 'See the AeroIPTVs plans' }, whatsappMessage, whatsappLabel = 'Ask on WhatsApp' }) {
+export function CtaBand({ title, text, primary = { href: '/pricing/', label: 'See the Aero IPTV plans' }, whatsappMessage, whatsappLabel = 'Ask on WhatsApp' }) {
   return (
     <section className="section section--tight">
       <div className="container">

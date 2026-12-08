@@ -17,7 +17,7 @@ const archivo = Lexend({ subsets: ['latin'], variable: '--font-head', display: '
 
 export const metadata = {
   metadataBase: new URL(site.url),
-  title: { default: 'AeroIPTVs: Best IPTV Subscription, Free Trial, 4K', template: '%s | AeroIPTVs' },
+  title: { default: 'Aero IPTV: Best IPTV Subscription, Free Trial, 4K', template: '%s | Aero IPTV' },
   description: site.description,
   applicationName: site.name,
   manifest: '/manifest.webmanifest',
@@ -26,7 +26,7 @@ export const metadata = {
     siteName: site.name,
     type: 'website',
     locale: site.ogLocale,
-    images: [{ url: site.ogImage, width: 1200, height: 630, alt: 'AeroIPTVs: 4K IPTV with 50,000+ live channels and 200,000+ VOD movies and series' }],
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: 'Aero IPTV: 4K IPTV with 50,000+ live channels and 200,000+ VOD movies and series' }],
   },
   twitter: { card: 'summary_large_image' },
   ...verificationMeta(),

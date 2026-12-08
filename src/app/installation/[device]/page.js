@@ -11,21 +11,21 @@ import { breadcrumbLd, faqLd, graph, howToLd, plainText, webPageLd } from '@/lib
 
 /** Per-device meta descriptions (unique per guide). */
 const guideMeta = {
-  firestick: 'AeroIPTVs on Firestick and Fire TV: download a player from the Amazon Appstore, sign in and open 50,000+ channels in up to 4K. Quick steps, 24/7 help.',
-  'android-tv': 'AeroIPTVs on Android TV and Google TV: install a Google Play player, sign in and watch live TV and 200,000+ VOD titles on the big screen, with fixes.',
-  'samsung-tv': 'AeroIPTVs on a Samsung Smart TV with no extra box: choose a player in Samsung Apps, add your playlist and watch in 4K with the TV guide.',
-  'lg-tv': 'AeroIPTVs on an LG Smart TV: install a webOS player, add your playlist and stream live sport, news and movies without extra hardware. Fixes included.',
-  'apple-tv': 'AeroIPTVs on Apple TV: get an App Store player, sign in with the Siri Remote and watch live channels and 4K films on tvOS. Short, clear steps.',
-  mag: 'AeroIPTVs on a MAG box: send the MAC address, enter the portal URL, restart and your channels load with the guide. Error fixes and 24/7 WhatsApp help.',
-  iphone: 'AeroIPTVs on iPhone and iPad: add a player, sign in and take live TV and series anywhere, then AirPlay to the TV at home. A fast setup.',
-  android: 'AeroIPTVs on Android phones and tablets: install a Google Play player, sign in and watch live TV on the go, or cast to your TV with one tap.',
-  windows: 'AeroIPTVs on a Windows PC: play live TV and 4K films with a Microsoft Store player or VLC and your M3U link. Clear steps plus quick fixes.',
-  mac: 'AeroIPTVs on Mac: turn a MacBook or iMac into a TV with a native player or VLC, 50,000+ live channels and 200,000+ VOD titles. Simple steps.',
+  firestick: 'Aero IPTV on Firestick and Fire TV: download a player from the Amazon Appstore, sign in and open 50,000+ channels in up to 4K. Quick steps, 24/7 help.',
+  'android-tv': 'Aero IPTV on Android TV and Google TV: install a Google Play player, sign in and watch live TV and 200,000+ VOD titles on the big screen, with fixes.',
+  'samsung-tv': 'Aero IPTV on a Samsung Smart TV with no extra box: choose a player in Samsung Apps, add your playlist and watch in 4K with the TV guide.',
+  'lg-tv': 'Aero IPTV on an LG Smart TV: install a webOS player, add your playlist and stream live sport, news and movies without extra hardware. Fixes included.',
+  'apple-tv': 'Aero IPTV on Apple TV: get an App Store player, sign in with the Siri Remote and watch live channels and 4K films on tvOS. Short, clear steps.',
+  mag: 'Aero IPTV on a MAG box: send the MAC address, enter the portal URL, restart and your channels load with the guide. Error fixes and 24/7 WhatsApp help.',
+  iphone: 'Aero IPTV on iPhone and iPad: add a player, sign in and take live TV and series anywhere, then AirPlay to the TV at home. A fast setup.',
+  android: 'Aero IPTV on Android phones and tablets: install a Google Play player, sign in and watch live TV on the go, or cast to your TV with one tap.',
+  windows: 'Aero IPTV on a Windows PC: play live TV and 4K films with a Microsoft Store player or VLC and your M3U link. Clear steps plus quick fixes.',
+  mac: 'Aero IPTV on Mac: turn a MacBook or iMac into a TV with a native player or VLC, 50,000+ live channels and 200,000+ VOD titles. Simple steps.',
 };
 
 const guideTitle = (name) => {
-  const long = `AeroIPTVs: How to Set Up IPTV on ${name}`;
-  return long.length <= 60 ? long : `AeroIPTVs: IPTV on ${name}`;
+  const long = `Aero IPTV: How to Set Up IPTV on ${name}`;
+  return long.length <= 60 ? long : `Aero IPTV: IPTV on ${name}`;
 };
 
 export const dynamicParams = false;
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }) {
   if (!g) return {};
   return buildMetadata({
     title: guideTitle(g.device.seoName || g.device.name),
-    description: guideMeta[g.device.slug] || `AeroIPTVs setup guide for ${g.device.seoName || g.device.name}: add a player, enter your login and start watching, with 24/7 WhatsApp help from the team.`,
+    description: guideMeta[g.device.slug] || `Aero IPTV setup guide for ${g.device.seoName || g.device.name}: add a player, enter your login and start watching, with 24/7 WhatsApp help from the team.`,
     path: `/installation/${g.slug}/`,
   });
 }
@@ -88,7 +88,7 @@ export default async function GuidePage({ params }) {
             </div>
 
             <div className="guide-section" id="steps">
-              <h2>Setting up AeroIPTVs on {g.device.short}</h2>
+              <h2>Setting up Aero IPTV on {g.device.short}</h2>
               <ol className="step-list">
                 {g.steps.map((s) => (
                   <li key={s.title}>
@@ -149,8 +149,8 @@ export default async function GuidePage({ params }) {
       </section>
 
       <CtaBand
-        title={`Ready for AeroIPTVs on ${g.device.short}?`}
-        text="Choose an [AeroIPTVs plan](/pricing/) or [ask for a free trial](/free-trial/). Your login arrives on WhatsApp as soon as the line is active."
+        title={`Ready for Aero IPTV on ${g.device.short}?`}
+        text="Choose an [Aero IPTV plan](/pricing/) or [ask for a free trial](/free-trial/). Your login arrives on WhatsApp as soon as the line is active."
         whatsappMessage={whatsappMessages.installation(g.device.name)}
         whatsappLabel="Message the team"
       />

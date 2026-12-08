@@ -53,7 +53,7 @@ export function FloatingWhatsApp() {
           </button>
         </div>
       )}
-      <a href={url} target="_blank" rel="noopener noreferrer" className="wa-float__btn" aria-label="Chat with AeroIPTVs on WhatsApp (opens in a new tab)">
+      <a href={url} target="_blank" rel="noopener noreferrer" className="wa-float__btn" aria-label="Chat with Aero IPTV on WhatsApp (opens in a new tab)">
         <Icon name="whatsapp" />
       </a>
     </div>

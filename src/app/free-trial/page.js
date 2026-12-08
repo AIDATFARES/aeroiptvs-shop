@@ -7,9 +7,9 @@ import { trialFaq } from '@/data/faq';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, faqLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Free Trial: Test the Service Before You Pay';
+const title = 'Aero IPTV Free Trial: Test the Service Before You Pay';
 const description =
-  'AeroIPTVs free trial: try the best IPTV subscription, with 50,000+ channels and 200,000+ VOD movies and series in 4K, on your own TV first. No card needed.';
+  'Aero IPTV free trial: try the best IPTV subscription, with 50,000+ channels and 200,000+ VOD movies and series in 4K, on your own TV first. No card needed.';
 const path = '/free-trial/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -28,8 +28,8 @@ export default function FreeTrialPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Free trial"
-        title="Try AeroIPTVs for free before you buy"
-        lead="The test that matters happens in your own home: your TV, your internet connection and the channels you really watch. AeroIPTVs offers a free trial on request, with no card and no commitment. Choose a [plan](/pricing/) afterwards only if it works for you."
+        title="Try Aero IPTV for free before you buy"
+        lead="The test that matters happens in your own home: your TV, your internet connection and the channels you really watch. Aero IPTV offers a free trial on request, with no card and no commitment. Choose a [plan](/pricing/) afterwards only if it works for you."
       />
       <section className="section">
         <div className="container trial-layout">

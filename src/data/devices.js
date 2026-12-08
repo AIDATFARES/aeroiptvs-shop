@@ -1,5 +1,5 @@
 /**
- * Supported devices. AeroIPTVs runs inside player apps: a device is
+ * Supported devices. Aero IPTV runs inside player apps: a device is
  * listed when a compatible player exists for it. `supported: false` hides it site-wide.
  */
 export const devices = [

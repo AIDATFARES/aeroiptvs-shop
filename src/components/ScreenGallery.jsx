@@ -94,7 +94,7 @@ export default function ScreenGallery() {
             <li key={s.id} className="strip__item">
               <button type="button" onClick={() => show(i)} aria-label={`Preview screenshot: ${s.title}`}>
                 <span className="strip__media">
-                  <Image src={s.image} alt={`AeroIPTVs player screenshot: ${s.title}`} width={w} height={h} sizes="320px" loading={i < 3 ? 'eager' : 'lazy'} unoptimized />
+                  <Image src={s.image} alt={`Aero IPTV player screenshot: ${s.title}`} width={w} height={h} sizes="320px" loading={i < 3 ? 'eager' : 'lazy'} unoptimized />
                   <span className="strip__tag">{s.tag}</span>
                 </span>
                 <span className="strip__title">{s.title}</span>
@@ -115,7 +115,7 @@ export default function ScreenGallery() {
       >
         {open && current && (
           <figure className="lightbox__inner">
-            <Image src={current.image} alt={`AeroIPTVs player screenshot: ${current.title}`} width={screenSize(current.image)[0]} height={screenSize(current.image)[1]} unoptimized />
+            <Image src={current.image} alt={`Aero IPTV player screenshot: ${current.title}`} width={screenSize(current.image)[0]} height={screenSize(current.image)[1]} unoptimized />
             <figcaption><strong>{current.title}</strong> {current.text} <span className="lightbox__count">{index + 1} / {count}</span></figcaption>
             <button type="button" className="lightbox__close" onClick={() => setOpen(false)} aria-label="Close preview"><Icon name="close" /></button>
             <button type="button" className="lightbox__arrow lightbox__arrow--prev" onClick={() => go(-1)} aria-label="Previous screenshot"><Icon name="arrow" style={{ transform: 'rotate(180deg)' }} /></button>

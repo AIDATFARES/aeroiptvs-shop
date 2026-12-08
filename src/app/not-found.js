@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Icon from '@/components/Icon';
 
 export const metadata = {
-  title: { absolute: 'AeroIPTVs | Page Not Found (404)' },
+  title: { absolute: 'Aero IPTV | Page Not Found (404)' },
   robots: { index: false, follow: true },
 };
 
@@ -13,7 +13,7 @@ export default function NotFound() {
       <h1>We could not find that page</h1>
       <p className="lead">The link may be old or mistyped. Carry on from one of these pages instead.</p>
       <div className="btn-row btn-row--center" style={{ marginTop: 28 }}>
-        <Link href="/" className="btn btn--primary">AeroIPTVs home <Icon name="arrow" /></Link>
+        <Link href="/" className="btn btn--primary">Aero IPTV home <Icon name="arrow" /></Link>
         <Link href="/pricing/" className="btn btn--secondary">Pricing</Link>
         <Link href="/support/" className="btn btn--ghost">Help centre</Link>
       </div>

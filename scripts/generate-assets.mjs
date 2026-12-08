@@ -1,5 +1,5 @@
 /**
- * Builds the AeroIPTVs brand files and illustrations.
+ * Builds the Aero IPTV brand files and illustrations.
  *
  *   npm run assets
  *
@@ -36,7 +36,7 @@ const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="280" height="64"
   <g>${markInner('lg')}</g>
   <text x="76" y="42" font-family="${FONT}" font-size="27" font-weight="800" fill="${C.text}">Aero</text>
   <rect x="160" y="17" width="96" height="30" rx="15" fill="${C.gold}"/>
-  <text x="208" y="39" text-anchor="middle" font-family="${FONT}" font-size="18" font-weight="800" fill="${C.ink}">IPTVs</text>
+  <text x="208" y="39" text-anchor="middle" font-family="${FONT}" font-size="18" font-weight="800" fill="${C.ink}">IPTV</text>
 </svg>`;
 
 function pngToIco(pngs) {
@@ -91,7 +91,7 @@ const label = (x, y, text, size = 26, fill = C.text, weight = 700, anchor = 'sta
 const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   ${stage(1200, 630)}
   <g transform="translate(80 70) scale(1.5)">${markInner('og')}</g>
-  ${label(190, 130, 'AeroIPTVs', 56, C.text, 800)}
+  ${label(190, 130, 'Aero IPTV', 56, C.text, 800)}
   ${label(80, 270, 'Live sport, films and series', 56, C.text, 800)}
   ${label(80, 340, 'on every screen you own.', 56, C.gold, 800)}
   ${label(80, 420, '50,000+ live channels · 200,000+ movies &amp; series · 4K', 27, C.muted, 400)}

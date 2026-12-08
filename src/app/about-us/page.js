@@ -8,9 +8,9 @@ import { highlights } from '@/data/content';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs: The Team Behind the 4K IPTV Service';
+const title = 'Aero IPTV: The Team Behind the 4K IPTV Service';
 const description =
-  'AeroIPTVs (also typed Aero IPTVs or Aero IPTV) is the best IPTV subscription for the USA, Canada and Europe, with 50,000+ channels, 200,000+ VOD and 24/7 help.';
+  'Aero IPTV is the best IPTV subscription for the USA, Canada and Europe, with 50,000+ channels, 200,000+ VOD and 24/7 help.';
 const path = '/about-us/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -30,8 +30,8 @@ export default function AboutPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="About us"
-        title="The team behind AeroIPTVs"
-        lead="AeroIPTVs (also written Aero IPTVs, AeroIPTV or Aero IPTV) is a [4K IPTV service](/features/) for people who want live TV, sport and films without a cable contract, a satellite dish or technical know-how."
+        title="The team behind Aero IPTV"
+        lead="Aero IPTV is a [4K IPTV service](/features/) for people who want live TV, sport and films without a cable contract, a satellite dish or technical know-how."
       />
 
       <section className="section">
@@ -48,13 +48,13 @@ export default function AboutPage() {
             </p>
             <h2>How the name is spelled</h2>
             <p>
-              The name comes from “aero”, something light and open, plus IPTV. People type it as AeroIPTVs, Aero IPTVs, AeroIPTV or Aero IPTV, and any of those should lead here. We keep <Link href="/pricing/">plans easy to read</Link>, offer a <Link href="/free-trial/">free trial</Link> before you commit and explain every step in plain words.
+              The name comes from “aero”, something light and open, plus IPTV. The name is Aero IPTV, and you will also find it written as one word, AeroIPTV. We keep <Link href="/pricing/">plans easy to read</Link>, offer a <Link href="/free-trial/">free trial</Link> before you commit and explain every step in plain words.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="specs" aria-label="AeroIPTVs in numbers">
+      <section className="specs" aria-label="Aero IPTV in numbers">
         <ul className="specs__list">
           {highlights.map((h) => (
             <li key={h.label}>
@@ -93,7 +93,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <CtaBand title="Say hello to the AeroIPTVs team" text="Message us on WhatsApp before you buy. Many answers are already in the [FAQ](/faq/)." whatsappMessage={whatsappMessages.general} />
+      <CtaBand title="Say hello to the Aero IPTV team" text="Message us on WhatsApp before you buy. Many answers are already in the [FAQ](/faq/)." whatsappMessage={whatsappMessages.general} />
     </>
   );
 }

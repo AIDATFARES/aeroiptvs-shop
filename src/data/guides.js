@@ -1,7 +1,7 @@
 import { devices } from './devices';
 
 /**
- * Setup guides, one per supported device. Steps are app-neutral: the AeroIPTVs
+ * Setup guides, one per supported device. Steps are app-neutral: the Aero IPTV
  * team tells each customer which login type applies (Xtream Codes, M3U link
  * or MAG portal) and which player runs best on their hardware.
  */
@@ -17,7 +17,7 @@ const firstLoadStep = {
 };
 
 const sharedRequirements = [
-  'An active AeroIPTVs plan or free trial, with the login delivered to you on WhatsApp',
+  'An active Aero IPTV plan or free trial, with the login delivered to you on WhatsApp',
   'A stable internet connection (on a TV, a cable is better than Wi-Fi)',
   'Some free storage for a single player app',
 ];
@@ -40,7 +40,7 @@ const sharedFixes = [
 const deviceGuides = {
   firestick: {
     intro:
-      'A Fire TV Stick can turn nearly any HDMI television into an AeroIPTVs screen. Install a single player from the Amazon Appstore, enter your [login](/support/getting-started/#login-details) one time, and your channels wait for you each time the TV comes on.',
+      'A Fire TV Stick can turn nearly any HDMI television into an Aero IPTV screen. Install a single player from the Amazon Appstore, enter your [login](/support/getting-started/#login-details) one time, and your channels wait for you each time the TV comes on.',
     requirements: ['A Fire TV Stick, Fire TV Cube or Fire TV Edition television signed in to an Amazon account'],
     steps: [
       { title: 'Open Find, then Search', body: 'On the Fire TV home screen, move to Find and choose Search. Or hold the microphone button on the remote and say the name of the player our team gave you.' },
@@ -68,7 +68,7 @@ const deviceGuides = {
   },
   'samsung-tv': {
     intro:
-      'Samsung Smart TVs use Tizen and include an app store with several IPTV players. Some let you type your AeroIPTVs login on the TV; others display a device code that you activate on the player’s website. [LG owners](/installation/lg-tv/) follow a very similar route.',
+      'Samsung Smart TVs use Tizen and include an app store with several IPTV players. Some let you type your Aero IPTV login on the TV; others display a device code that you activate on the player’s website. [LG owners](/installation/lg-tv/) follow a very similar route.',
     requirements: ['A Samsung Smart TV (Tizen) connected to the internet and signed in to a Samsung account'],
     steps: [
       { title: 'Go to Apps in Smart Hub', body: 'Press Home on the remote, choose Apps and use the magnifier to search for the player our team named.' },
@@ -82,7 +82,7 @@ const deviceGuides = {
   },
   'lg-tv': {
     intro:
-      'LG TVs run webOS and the LG Content Store. Install a player from there and AeroIPTVs streams on the TV with no extra box. The steps are close to those for [Samsung TVs](/installation/samsung-tv/).',
+      'LG TVs run webOS and the LG Content Store. Install a player from there and Aero IPTV streams on the TV with no extra box. The steps are close to those for [Samsung TVs](/installation/samsung-tv/).',
     requirements: ['An LG Smart TV (webOS) with an internet connection'],
     steps: [
       { title: 'Open the LG Content Store', body: 'Press Home on the Magic Remote and open the LG Content Store (labelled Apps on some models).' },
@@ -95,7 +95,7 @@ const deviceGuides = {
     ],
   },
   'apple-tv': {
-    intro: 'On Apple TV, AeroIPTVs plays inside an App Store player that you control with the Siri Remote, which makes for a tidy living-room setup. Other screens are covered in the [setup guides](/installation/).',
+    intro: 'On Apple TV, Aero IPTV plays inside an App Store player that you control with the Siri Remote, which makes for a tidy living-room setup. Other screens are covered in the [setup guides](/installation/).',
     requirements: ['An Apple TV HD or Apple TV 4K on a current version of tvOS'],
     steps: [
       { title: 'Launch the App Store', body: 'On the home screen, open the App Store and select Search.' },
@@ -109,12 +109,12 @@ const deviceGuides = {
   },
   mag: {
     intro:
-      'MAG boxes need no apps. They load AeroIPTVs from a portal that identifies the box by its MAC address. We attach the box to your plan and send a [portal address](/support/getting-started/#login-details) for the settings menu.',
+      'MAG boxes need no apps. They load Aero IPTV from a portal that identifies the box by its MAC address. We attach the box to your plan and send a [portal address](/support/getting-started/#login-details) for the settings menu.',
     requirements: ['A MAG box connected to the TV and the internet', 'The MAC address on the label under the box (normally beginning 00:1A:79)'],
     steps: [
       { title: 'Send us the MAC address', body: 'Message the MAC address from the label [on WhatsApp](/contact/). We link it to your plan and answer with your portal URL.' },
       { title: 'Open the portal settings', body: 'On the box, choose Settings, System settings, Servers, Portals.' },
-      { title: 'Add the portal', body: 'Call Portal 1 “AeroIPTVs”, type the portal URL exactly as we sent it and press OK.' },
+      { title: 'Add the portal', body: 'Call Portal 1 “Aero IPTV”, type the portal URL exactly as we sent it and press OK.' },
       { title: 'Restart the box', body: 'Select Restart portal, or unplug the box for ten seconds. Your channel list loads during start-up.' },
     ],
     troubleshooting: [
@@ -122,7 +122,7 @@ const deviceGuides = {
     ],
   },
   iphone: {
-    intro: 'With an App Store player, AeroIPTVs follows your iPhone or iPad from the kitchen to the garden, or to a hotel abroad. At home it works well alongside [Apple TV](/installation/apple-tv/).',
+    intro: 'With an App Store player, Aero IPTV follows your iPhone or iPad from the kitchen to the garden, or to a hotel abroad. At home it works well alongside [Apple TV](/installation/apple-tv/).',
     requirements: ['An iPhone or iPad on a recent iOS or iPadOS'],
     steps: [
       { title: 'Install a player', body: 'Open the App Store, search for the player we recommended and tap Get.' },
@@ -135,7 +135,7 @@ const deviceGuides = {
     ],
   },
   android: {
-    intro: 'Google Play offers many IPTV players for Android phones and tablets, so AeroIPTVs can travel with you wherever there is a [stable connection](/blog/fix-iptv-buffering/).',
+    intro: 'Google Play offers many IPTV players for Android phones and tablets, so Aero IPTV can travel with you wherever there is a [stable connection](/blog/fix-iptv-buffering/).',
     requirements: ['An Android phone or tablet with Google Play'],
     steps: [
       { title: 'Install a player', body: 'Open Google Play, search for the player we suggested and tap Install.' },
@@ -161,7 +161,7 @@ const deviceGuides = {
     ],
   },
   mac: {
-    intro: 'On a Mac, watch AeroIPTVs in a native Mac App Store player or load the playlist in VLC, the same way as on a [Windows PC](/installation/windows/).',
+    intro: 'On a Mac, watch Aero IPTV in a native Mac App Store player or load the playlist in VLC, the same way as on a [Windows PC](/installation/windows/).',
     requirements: ['A Mac on a recent version of macOS'],
     steps: [
       { title: 'Pick a player', body: 'Install the player we named from the Mac App Store, or download VLC from its official site.' },
@@ -203,7 +203,7 @@ export const guides = devices
       faq: [
         {
           q: `Which player is best for ${d.short}?`,
-          a: 'Players change often, so the [AeroIPTVs team](/contact/) tells you which one runs well on your exact model right now. Just ask on WhatsApp.',
+          a: 'Players change often, so the [Aero IPTV team](/contact/) tells you which one runs well on your exact model right now. Just ask on WhatsApp.',
         },
         {
           q: `Does one plan also cover my other screens besides ${d.short}?`,

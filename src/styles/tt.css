@@ -1,4 +1,4 @@
-/* AeroIPTVs: simple, theme-like layer loaded last. Flat colours, no glows, no decoration strips. */
+/* Aero IPTV: simple, theme-like layer loaded last. Flat colours, no glows, no decoration strips. */
 
 /* Calm the base */
 .site-header::after { display: none; }

@@ -47,7 +47,7 @@ export function serviceLd() {
   return {
     '@type': 'Service',
     '@id': `${site.url}/#service`,
-    name: 'AeroIPTVs subscription',
+    name: 'Aero IPTV subscription',
     serviceType: 'IPTV subscription',
     description: site.description,
     provider: { '@id': ORG_ID },

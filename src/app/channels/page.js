@@ -11,9 +11,9 @@ import { serviceStats } from '@/lib/stats';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Channels: 50,000+ Live TV, 200,000+ VOD';
+const title = 'Aero IPTV Channels: 50,000+ Live TV, 200,000+ VOD';
 const description =
-  'AeroIPTVs channel line-up: the best IPTV subscription with 50,000+ channels and 200,000+ VOD movies and series in 4K, covering sport, news, kids and world TV.';
+  'Aero IPTV channel line-up: the best IPTV subscription with 50,000+ channels and 200,000+ VOD movies and series in 4K, covering sport, news, kids and world TV.';
 const path = '/channels/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -27,8 +27,8 @@ export default function ChannelsPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Channels & VOD"
-        title="What is on AeroIPTVs: 50,000+ live channels and 200,000+ VOD titles"
-        lead="AeroIPTVs sorts its channels by type and country, so live sport, news, kids’ TV and world packages are quick to find. All of it is included in every [plan](/pricing/), in 4K or Full HD, with the programme guide."
+        title="What is on Aero IPTV: 50,000+ live channels and 200,000+ VOD titles"
+        lead="Aero IPTV sorts its channels by type and country, so live sport, news, kids’ TV and world packages are quick to find. All of it is included in every [plan](/pricing/), in 4K or Full HD, with the programme guide."
       />
 
       <section className="section section--tight" aria-labelledby="gallery-title">
@@ -102,7 +102,7 @@ export default function ChannelsPage() {
       <CtaBand
         title="Is your favourite channel on the list?"
         text="Ask before you buy, or check for yourself in a [free trial](/free-trial/)."
-        primary={{ href: '/pricing/', label: 'See AeroIPTVs plans' }}
+        primary={{ href: '/pricing/', label: 'See Aero IPTV plans' }}
         whatsappMessage={whatsappMessages.channels}
         whatsappLabel="Ask about a channel"
       />

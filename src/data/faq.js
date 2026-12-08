@@ -1,13 +1,13 @@
 export const faqCategories = [
   {
     id: 'basics',
-    title: 'About AeroIPTVs',
+    title: 'About Aero IPTV',
     items: [
-      { q: 'What is AeroIPTVs?', a: 'AeroIPTVs is an IPTV subscription: live television plus a library of films and series, delivered through your home internet instead of a dish or a cable box. You add a player app to a screen, enter the login we give you and the channel list loads. Each common device has its own [setup guide](/installation/).' },
-      { q: 'Is it written AeroIPTVs, Aero IPTVs or Aero IPTV?', a: 'All of them point here. The name is spelled AeroIPTVs, and people also type Aero IPTVs, AeroIPTV, Aero IPTV or aeroiptvs.shop. Searching any of those spellings should bring you to this website.' },
+      { q: 'What is Aero IPTV?', a: 'Aero IPTV is an IPTV subscription: live television plus a library of films and series, delivered through your home internet instead of a dish or a cable box. You add a player app to a screen, enter the login we give you and the channel list loads. Each common device has its own [setup guide](/installation/).' },
+      { q: 'Is it Aero IPTV or AeroIPTV?', a: 'Both mean this service. The name is Aero IPTV; some people type it as one word, AeroIPTV, or simply search for aeroiptvs.shop. Every plan, guide and support chat on this site belongs to the same service.' },
       { q: 'What do I get with a subscription?', a: 'Every plan includes 50,000+ live channels and 200,000+ VOD movies and series, sorted by country and category, in 4K and Full HD with a programme guide. The [channels page](/channels/) shows how everything is grouped.' },
       { q: 'Do I need a satellite dish or cable box?', a: 'No. Everything arrives over your internet line. You need a [compatible screen](/devices/), a player app and the login we send you.' },
-      { q: 'Can I try AeroIPTVs for free?', a: 'Yes. Send a [free trial request](/free-trial/) and the team replies on WhatsApp with test access, so you can see the picture at home before paying.' },
+      { q: 'Can I try Aero IPTV for free?', a: 'Yes. Send a [free trial request](/free-trial/) and the team replies on WhatsApp with test access, so you can see the picture at home before paying.' },
       { q: 'Which countries is it for?', a: 'It is made for homes in the USA, Canada and Europe, and the line-up holds channels from around the world. Live somewhere else? [Ask us](/contact/) and you will get a clear answer.' },
     ],
   },
@@ -92,5 +92,5 @@ export const resellerFaq = [
   { q: 'Who sets my clients’ prices?', a: 'You do. The [profit calculator](/reseller/#calculator) gives a quick idea of your margin.' },
   { q: 'How do I get panel access?', a: 'Choose a credit pack and send the request on WhatsApp. Once payment is confirmed, the team opens your panel.' },
   { q: 'Can I see the panel first?', a: 'Yes. Ask for a demo on WhatsApp and the team shows how lines are created and renewed.' },
-  { q: 'Who supports my clients?', a: 'You are their first contact. The AeroIPTVs team backs you up 24/7 on WhatsApp, and your clients can use the free public [setup guides](/installation/).' },
+  { q: 'Who supports my clients?', a: 'You are their first contact. The Aero IPTV team backs you up 24/7 on WhatsApp, and your clients can use the free public [setup guides](/installation/).' },
 ];

@@ -121,7 +121,7 @@ export function PlanFinder({ syncUrl = false, headingLevel: H = 'h3' }) {
 
       <div className="builder__ticket" aria-live="polite">
         <div key={pulse} className="builder__ticket-inner">
-          <span className="builder__kicker">Your AeroIPTVs choice</span>
+          <span className="builder__kicker">Your Aero IPTV choice</span>
           <H className="builder__title">{duration.label} · {screensLabel(devices)}</H>
           <div className="builder__price">
             {discount && <s className="builder__was">{formatMoney(discount.compareAt)}</s>}

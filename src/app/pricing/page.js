@@ -13,9 +13,9 @@ import { formatMoney } from '@/lib/pricing';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, faqLd, graph, serviceLd, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Prices: IPTV Plans from $35 for 3 Months';
+const title = 'Aero IPTV Prices: IPTV Plans from $35 for 3 Months';
 const description =
-  'AeroIPTVs pricing: the best IPTV subscription from $35, with 50,000+ channels and 200,000+ VOD in 4K, 1 to 3 screens and a 5-day refund window.';
+  'Aero IPTV pricing: the best IPTV subscription from $35, with 50,000+ channels and 200,000+ VOD in 4K, 1 to 3 screens and a 5-day refund window.';
 const path = '/pricing/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -28,8 +28,8 @@ export default function PricingPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Pricing"
-        title="AeroIPTVs plans: pick 3, 6 or 12 months and up to 3 screens"
-        lead="Every AeroIPTVs plan includes the same 50,000+ [live channels](/channels/), the 200,000+ VOD library, 4K and Full HD, the TV guide and 24/7 WhatsApp help. You only decide the length and how many screens play together, and a longer plan means a lower price per month."
+        title="Aero IPTV plans: pick 3, 6 or 12 months and up to 3 screens"
+        lead="Every Aero IPTV plan includes the same 50,000+ [live channels](/channels/), the 200,000+ VOD library, 4K and Full HD, the TV guide and 24/7 WhatsApp help. You only decide the length and how many screens play together, and a longer plan means a lower price per month."
       />
 
       <section className="section" id="all-plans" aria-labelledby="all-title">
@@ -53,7 +53,7 @@ export default function PricingPage() {
       <section className="section" id="trial" aria-labelledby="inc-title">
         <div className="container split split--top">
           <div>
-            <SectionHead eyebrow="Before paying" title="Test AeroIPTVs before you pay" id="inc-title">
+            <SectionHead eyebrow="Before paying" title="Test Aero IPTV before you pay" id="inc-title">
               Tell the team your device and the channels you cannot miss, and test access comes back on WhatsApp. No card needed. Still unsure? Our [plan guide](/blog/choose-an-iptv-plan/) helps you decide.
             </SectionHead>
             <div className="btn-row">

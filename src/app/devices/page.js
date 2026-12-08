@@ -7,9 +7,9 @@ import { deviceGroups, supportedDevices } from '@/data/devices';
 import { buildMetadata } from '@/lib/seo';
 import { breadcrumbLd, graph, webPageLd } from '@/lib/jsonld';
 
-const title = 'AeroIPTVs Devices: Fire TV, Smart TV, Phone and PC';
+const title = 'Aero IPTV Devices: Fire TV, Smart TV, Phone and PC';
 const description =
-  'AeroIPTVs works on Firestick, Samsung and LG TVs, Android TV, Apple TV, MAG, iPhone, Android, Windows and Mac: the best IPTV subscription for every screen.';
+  'Aero IPTV works on Firestick, Samsung and LG TVs, Android TV, Apple TV, MAG, iPhone, Android, Windows and Mac: the best IPTV subscription for every screen.';
 const path = '/devices/';
 
 export const metadata = buildMetadata({ title, description, path });
@@ -23,8 +23,8 @@ export default function DevicesPage() {
       <PageHero
         breadcrumbs={crumbs}
         eyebrow="Supported devices"
-        title="Devices that can play AeroIPTVs"
-        lead="AeroIPTVs runs in player apps, so nearly any recent TV, stick, set-top box, phone, tablet or computer can play it. Find your device, see which store it uses and open its [setup guide](/installation/). One plan covers them all, and its screen count sets how many play at once."
+        title="Devices that can play Aero IPTV"
+        lead="Aero IPTV runs in player apps, so nearly any recent TV, stick, set-top box, phone, tablet or computer can play it. Find your device, see which store it uses and open its [setup guide](/installation/). One plan covers them all, and its screen count sets how many play at once."
       />
       <section className="section">
         <div className="container">
@@ -51,7 +51,7 @@ export default function DevicesPage() {
       </section>
       <CtaBand
         title="Not sure which device to use?"
-        text="Tell the [AeroIPTVs team](/contact/) what is connected to your TV and they will suggest the easiest route. The [login help](/support/getting-started/#login-details) compares the options too."
+        text="Tell the [Aero IPTV team](/contact/) what is connected to your TV and they will suggest the easiest route. The [login help](/support/getting-started/#login-details) compares the options too."
         primary={{ href: '/installation/', label: 'Browse the setup guides' }}
         whatsappMessage={whatsappMessages.support}
       />

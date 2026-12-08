@@ -59,7 +59,7 @@ export const footerNav = [
       { href: '/blog/', label: 'Blog' },
       { href: '/contact/', label: 'Contact' },
       { href: '/reseller/', label: 'Become a reseller' },
-      { href: '/about-us/', label: 'About AeroIPTVs' },
+      { href: '/about-us/', label: 'About Aero IPTV' },
     ],
   },
   {

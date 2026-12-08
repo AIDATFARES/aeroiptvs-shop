@@ -39,7 +39,7 @@ export default async function HelpCategoryPage({ params }) {
   return (
     <>
       <JsonLd data={graph(webPageLd({ path, name: c.seoTitle, description: c.metaDescription }), breadcrumbLd(crumbs), faq)} />
-      <PageHero breadcrumbs={crumbs} eyebrow={`Support · ${c.articles.length} articles`} title={`${c.title}: AeroIPTVs help articles`} lead={`${c.intro} Read the articles below or jump to the one you need.`} />
+      <PageHero breadcrumbs={crumbs} eyebrow={`Support · ${c.articles.length} articles`} title={`${c.title}: Aero IPTV help articles`} lead={`${c.intro} Read the articles below or jump to the one you need.`} />
       <section className="section">
         <div className="container help-layout">
           <nav className="help-toc" aria-label="Articles in this topic">

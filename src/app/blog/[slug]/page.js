@@ -133,7 +133,7 @@ export default async function PostPage({ params }) {
                 <Block key={i} block={b} />
               ))}
               <p className="muted" style={{ fontSize: '0.9rem' }}>
-                By the <Link href="/">AeroIPTVs</Link> team. Want to ask about this article? <Link href="/contact/">Get in touch</Link>.
+                By the <Link href="/">Aero IPTV</Link> team. Want to ask about this article? <Link href="/contact/">Get in touch</Link>.
               </p>
             </div>
           </div>

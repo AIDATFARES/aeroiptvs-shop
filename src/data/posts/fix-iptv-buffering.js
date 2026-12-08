@@ -1,7 +1,7 @@
 import { parseArticle } from '@/lib/article';
 
 const body = `
-A frozen frame in the last minutes of a match is one of the most irritating things a TV can do. The usual reaction is to blame the IPTV service, yet when we look at support chats at AeroIPTVs (also written Aero IPTVs or AeroIPTV) the weak link is far more often inside the home than on a server: a Wi-Fi signal that wobbles, a stick that is nearly full or a router that has not been restarted in months.
+A frozen frame in the last minutes of a match is one of the most irritating things a TV can do. The usual reaction is to blame the IPTV service, yet when we look at support chats at Aero IPTV the weak link is far more often inside the home than on a server: a Wi-Fi signal that wobbles, a stick that is nearly full or a router that has not been restarted in months.
 
 This guide follows the path the picture takes, from your internet line to the router, the cable or Wi-Fi, the device and finally the app. Check each stage in order and you will normally find the cause in half an hour, without buying anything. It also tells you when the problem is not yours, and what to send the team in that case.
 
@@ -153,8 +153,8 @@ Buffering is a queue that runs dry. Walk through the stages in order: the line, 
 export default {
   slug: 'fix-iptv-buffering',
   title: 'Fix IPTV Buffering: A Stage-by-Stage Home Network Checklist',
-  seoTitle: 'AeroIPTVs Buffering Fix: Line, Router, Wi-Fi, Device',
-  metaDescription: 'AeroIPTVs buffering guide: check speed per screen, router, cable or Wi-Fi, device and app in order, then follow a ten-step routine and send support clear notes.',
+  seoTitle: 'Aero IPTV Buffering Fix: Line, Router, Wi-Fi, Device',
+  metaDescription: 'Aero IPTV buffering guide: check speed per screen, router, cable or Wi-Fi, device and app in order, then follow a ten-step routine and send support clear notes.',
   description:
     'Why IPTV freezes and how to fix it: a stage-by-stage checklist covering your line, router, cable or Wi-Fi, device, app and busy-evening congestion, plus a ten-step routine.',
   category: 'Troubleshooting',

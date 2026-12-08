@@ -5,5 +5,5 @@
   <path d="M10 50 Q32 38 54 50" fill="none" stroke="#f1e7d3" stroke-width="4" stroke-linecap="round"/></g>
   <text x="76" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#f4f1ed">Aero</text>
   <rect x="160" y="17" width="96" height="30" rx="15" fill="#f1e7d3"/>
-  <text x="208" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0a1a1c">IPTVs</text>
+  <text x="208" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0a1a1c">IPTV</text>
 </svg>
